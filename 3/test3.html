@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="test3.css" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <div class="welcome-text">Welcome to the Search Page</div>
+    <div class="search-wrapper">
+      <form
+        class="search-box"
+        action="https://www.google.com/search"
+        method="get"
+        target="_blank"
+      >
+        <span
+          class="icon"
+          onclick="document.querySelector('.search-box').submit()"
+          >🔍</span
+        >
+        <input type="text" name="q" placeholder="Search..." />
+        <button type="submit" class="filter">⚙️</button>
+      </form>
+      <div class="glow"></div>
+    </div>
+  </body>
+</html>
